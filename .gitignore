@@ -1,0 +1,16 @@
+# Runtime database & generated cache
+data/*.sqlite
+data/*.sqlite-journal
+storage/cache/
+
+# One-off batch export folders & archives
+Hasil_*/
+Hasil_*.zip
+
+# Office / editor temporary files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+.jarvisignore
+engine/__pycache__/

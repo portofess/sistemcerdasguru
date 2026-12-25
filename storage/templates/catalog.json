@@ -1,0 +1,1784 @@
+{
+  "modules": [
+    {
+      "code": "01-PROTA",
+      "title": "Program Tahunan (PROTA)",
+      "desc": "Struktur tema, sub-tema, dan alokasi pekan selama 1 tahun ajaran.",
+      "icon": "calendar-range"
+    },
+    {
+      "code": "02-PROSEM",
+      "title": "Program Semester (PROSEM)",
+      "desc": "Pemetaan jadwal tema, sub-tema, dan pekan efektif per semester.",
+      "icon": "calendar-days"
+    },
+    {
+      "code": "03-RPM",
+      "title": "Rencana Pembelajaran Mendalam (RPM)",
+      "desc": "Modul ajar mingguan lengkap dengan AIK, ceklis, formatif, anekdot, hasil karya & rubrik.",
+      "icon": "book-open"
+    },
+    {
+      "code": "04-RPPH",
+      "title": "RPPH Harian",
+      "desc": "Rencana pelaksanaan pembelajaran harian turunan langsung dari RPM.",
+      "icon": "clipboard-list"
+    },
+    {
+      "code": "05-ASESMEN-FORMATIF",
+      "title": "Asesmen Formatif",
+      "desc": "Lampiran Instrumen 1–6 (ceklis, rekap kelas, catatan anekdot, hasil karya, rubrik).",
+      "icon": "check-square"
+    },
+    {
+      "code": "06-ASESMEN-KEAGAMAAN",
+      "title": "Asesmen Keagamaan (PAI)",
+      "desc": "Ceklis Adab Islami, Doa Harian (berharakat), Hadits Pendek & Hafalan Surah Juz Amma.",
+      "icon": "book-heart"
+    },
+    {
+      "code": "07-ASESMEN-KHAS-RA",
+      "title": "Asesmen Khas & Panca Cinta",
+      "desc": "Instrumen penilaian Panca Cinta, materi pokok PAI & pengenalan Bahasa Arab-Hijaiah.",
+      "icon": "sparkles"
+    },
+    {
+      "code": "08-REKAP-SUMATIF",
+      "title": "Rekap Asesmen Sumatif",
+      "desc": "Rekapitulasi capaian tujuan pembelajaran seluruh anak per periode 3 bulan.",
+      "icon": "bar-chart-3"
+    },
+    {
+      "code": "09-KOKURIKULER",
+      "title": "Dokumen Kokurikuler",
+      "desc": "Panduan kegiatan proyek kolaboratif, 7 KAIH, dan penguatan karakter.",
+      "icon": "layers"
+    },
+    {
+      "code": "10-DAFTAR-HADIR",
+      "title": "Daftar Hadir Murid",
+      "desc": "Lembar presensi bulanan yang otomatis terisi daftar nama siswa kelas.",
+      "icon": "user-check"
+    },
+    {
+      "code": "11-JURNAL-GURU",
+      "title": "Jurnal Guru",
+      "desc": "Buku catatan keterlaksanaan dan refleksi pembelajaran guru sepanjang semester.",
+      "icon": "notebook-pen"
+    },
+    {
+      "code": "12-BUKU-PENGHUBUNG",
+      "title": "Buku Penghubung 7 KAIH",
+      "desc": "Komunikasi harian guru dan orang tua untuk 7 Kebiasaan Anak Indonesia Hebat.",
+      "icon": "message-square-heart"
+    },
+    {
+      "code": "13-JADWAL-HARIAN",
+      "title": "Jadwal Kegiatan Harian",
+      "desc": "Susunan rutinitas dan durasi layanan harian PAUD/KB.",
+      "icon": "clock"
+    },
+    {
+      "code": "14-JADWAL-MINGGUAN",
+      "title": "Jadwal Kegiatan Mingguan",
+      "desc": "Irama kegiatan belajar dan pembiasaan mingguan dari Senin sampai Sabtu.",
+      "icon": "calendar-clock"
+    },
+    {
+      "code": "15-PROGRAM-TAHUNAN",
+      "title": "Program Kegiatan Tahunan Sekolah",
+      "desc": "Kalender agenda kegiatan besar, parenting, dan hari besar sekolah setahun.",
+      "icon": "award"
+    }
+  ],
+  "semesters": {
+    "1": {
+      "01-PROTA": [
+        {
+          "template_file": "PROTA_RA-CAHAYA-CINTA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/01-PROTA/PROTA_RA-CAHAYA-CINTA_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "PROTA"
+        }
+      ],
+      "02-PROSEM": [
+        {
+          "template_file": "PROSEM_RA-CAHAYA-CINTA_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/02-PROSEM/PROSEM_RA-CAHAYA-CINTA_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "PROSEM — SEMESTER 1"
+        }
+      ],
+      "03-RPM": [
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "week_num": 1,
+          "label": "RPM — P1 — Mengenal Diri Cinta Allah Rasul"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "week_num": 2,
+          "label": "RPM — P2 — Ruang Alat RA Cinta Ilmu"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "week_num": 3,
+          "label": "RPM — P3 — Teman Bunda Guru Cinta Ortu Guru"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 4,
+          "label": "RPM — P4 — Aku Cinta Tanah Airku Hubbul Wathan"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 5,
+          "label": "RPM — P5 — Bendera Merah Putih Hubbul Wathan"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "week_num": 6,
+          "label": "RPM — P6 — Lambang Garuda Pancasila Tauhid"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "week_num": 7,
+          "label": "RPM — P7 — Pahlawan Muslim Indonesia"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "week_num": 8,
+          "label": "RPM — P8 — Busana Muslimah Nusantara"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "week_num": 9,
+          "label": "RPM — P9 — Lagu Kebangsaan Yaa Lal Wathan dan Shalawat"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "week_num": 10,
+          "label": "RPM — P10 — Ruang Rumah dan Keluarga Muslim"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "week_num": 11,
+          "label": "RPM — P11 — Alat Rumah Tangga dan Alat Ibadah"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "week_num": 12,
+          "label": "RPM — P12 — Halaman dan Kebun Cinta Lingkungan"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 13,
+          "label": "RPM — P13 — Tetangga dan Lingkungan Cinta Sesama"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "week_num": 14,
+          "label": "RPM — P14 — Matahari Cinta Allah Syukur Ciptaan"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 15,
+          "label": "RPM — P15 — Hujan Rahmat Allah dan Pelangi Ayat Allah"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "week_num": 16,
+          "label": "RPM — P16 — Bulan Hilal Ramadhan dan Bintang Kisah Ibrahim"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 17,
+          "label": "RPM — P17 — Angin Tentara Allah Kisah Nabi Sulaiman"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-3-4_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/03-RPM/RPM_RA-CAHAYA-CINTA_KB-3-4_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "week_num": 18,
+          "label": "RPM — P18 — Bumi Khalifah Cinta Lingkungan dan Tata Surya"
+        }
+      ],
+      "04-RPPH": [
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "week_num": 1,
+          "label": "RPPH HARIAN — P1 — Mengenal Diri Cinta Allah Rasul"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "week_num": 2,
+          "label": "RPPH HARIAN — P2 — Ruang Alat RA Cinta Ilmu"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "week_num": 3,
+          "label": "RPPH HARIAN — P3 — Teman Bunda Guru Cinta Ortu Guru"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 4,
+          "label": "RPPH HARIAN — P4 — Aku Cinta Tanah Airku Hubbul Wathan"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 5,
+          "label": "RPPH HARIAN — P5 — Bendera Merah Putih Hubbul Wathan"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "week_num": 6,
+          "label": "RPPH HARIAN — P6 — Lambang Garuda Pancasila Tauhid"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "week_num": 7,
+          "label": "RPPH HARIAN — P7 — Pahlawan Muslim Indonesia"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "week_num": 8,
+          "label": "RPPH HARIAN — P8 — Busana Muslimah Nusantara"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "week_num": 9,
+          "label": "RPPH HARIAN — P9 — Lagu Kebangsaan Yaa Lal Wathan dan Shalawat"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "week_num": 10,
+          "label": "RPPH HARIAN — P10 — Ruang Rumah dan Keluarga Muslim"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "week_num": 11,
+          "label": "RPPH HARIAN — P11 — Alat Rumah Tangga dan Alat Ibadah"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "week_num": 12,
+          "label": "RPPH HARIAN — P12 — Halaman dan Kebun Cinta Lingkungan"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 13,
+          "label": "RPPH HARIAN — P13 — Tetangga dan Lingkungan Cinta Sesama"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "week_num": 14,
+          "label": "RPPH HARIAN — P14 — Matahari Cinta Allah Syukur Ciptaan"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 15,
+          "label": "RPPH HARIAN — P15 — Hujan Rahmat Allah dan Pelangi Ayat Allah"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "week_num": 16,
+          "label": "RPPH HARIAN — P16 — Bulan Hilal Ramadhan dan Bintang Kisah Ibrahim"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 17,
+          "label": "RPPH HARIAN — P17 — Angin Tentara Allah Kisah Nabi Sulaiman"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "week_num": 18,
+          "label": "RPPH HARIAN — P18 — Bumi Khalifah Cinta Lingkungan dan Tata Surya"
+        }
+      ],
+      "05-ASESMEN-FORMATIF": [
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "week_num": 1,
+          "label": "ASESMEN FORMATIF — P1 — Mengenal Diri Cinta Allah Rasul"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "week_num": 2,
+          "label": "ASESMEN FORMATIF — P2 — Ruang Alat RA Cinta Ilmu"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "week_num": 3,
+          "label": "ASESMEN FORMATIF — P3 — Teman Bunda Guru Cinta Ortu Guru"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 4,
+          "label": "ASESMEN FORMATIF — P4 — Aku Cinta Tanah Airku Hubbul Wathan"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 5,
+          "label": "ASESMEN FORMATIF — P5 — Bendera Merah Putih Hubbul Wathan"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "week_num": 6,
+          "label": "ASESMEN FORMATIF — P6 — Lambang Garuda Pancasila Tauhid"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "week_num": 7,
+          "label": "ASESMEN FORMATIF — P7 — Pahlawan Muslim Indonesia"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "week_num": 8,
+          "label": "ASESMEN FORMATIF — P8 — Busana Muslimah Nusantara"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "week_num": 9,
+          "label": "ASESMEN FORMATIF — P9 — Lagu Kebangsaan Yaa Lal Wathan dan Shalawat"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "week_num": 10,
+          "label": "ASESMEN FORMATIF — P10 — Ruang Rumah dan Keluarga Muslim"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "week_num": 11,
+          "label": "ASESMEN FORMATIF — P11 — Alat Rumah Tangga dan Alat Ibadah"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "week_num": 12,
+          "label": "ASESMEN FORMATIF — P12 — Halaman dan Kebun Cinta Lingkungan"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 13,
+          "label": "ASESMEN FORMATIF — P13 — Tetangga dan Lingkungan Cinta Sesama"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "week_num": 14,
+          "label": "ASESMEN FORMATIF — P14 — Matahari Cinta Allah Syukur Ciptaan"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 15,
+          "label": "ASESMEN FORMATIF — P15 — Hujan Rahmat Allah dan Pelangi Ayat Allah"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "week_num": 16,
+          "label": "ASESMEN FORMATIF — P16 — Bulan Hilal Ramadhan dan Bintang Kisah Ibrahim"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 17,
+          "label": "ASESMEN FORMATIF — P17 — Angin Tentara Allah Kisah Nabi Sulaiman"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-3-4_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "week_num": 18,
+          "label": "ASESMEN FORMATIF — P18 — Bumi Khalifah Cinta Lingkungan dan Tata Surya"
+        }
+      ],
+      "06-ASESMEN-KEAGAMAAN": [
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "week_num": 1,
+          "label": "ASESMEN KEAGAMAAN — P1 — Mengenal Diri Cinta Allah Rasul"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "week_num": 2,
+          "label": "ASESMEN KEAGAMAAN — P2 — Ruang Alat RA Cinta Ilmu"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "week_num": 3,
+          "label": "ASESMEN KEAGAMAAN — P3 — Teman Bunda Guru Cinta Ortu Guru"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 4,
+          "label": "ASESMEN KEAGAMAAN — P4 — Aku Cinta Tanah Airku Hubbul Wathan"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 5,
+          "label": "ASESMEN KEAGAMAAN — P5 — Bendera Merah Putih Hubbul Wathan"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "week_num": 6,
+          "label": "ASESMEN KEAGAMAAN — P6 — Lambang Garuda Pancasila Tauhid"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "week_num": 7,
+          "label": "ASESMEN KEAGAMAAN — P7 — Pahlawan Muslim Indonesia"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "week_num": 8,
+          "label": "ASESMEN KEAGAMAAN — P8 — Busana Muslimah Nusantara"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "week_num": 9,
+          "label": "ASESMEN KEAGAMAAN — P9 — Lagu Kebangsaan Yaa Lal Wathan dan Shalawat"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "week_num": 10,
+          "label": "ASESMEN KEAGAMAAN — P10 — Ruang Rumah dan Keluarga Muslim"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "week_num": 11,
+          "label": "ASESMEN KEAGAMAAN — P11 — Alat Rumah Tangga dan Alat Ibadah"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "week_num": 12,
+          "label": "ASESMEN KEAGAMAAN — P12 — Halaman dan Kebun Cinta Lingkungan"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 13,
+          "label": "ASESMEN KEAGAMAAN — P13 — Tetangga dan Lingkungan Cinta Sesama"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "week_num": 14,
+          "label": "ASESMEN KEAGAMAAN — P14 — Matahari Cinta Allah Syukur Ciptaan"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 15,
+          "label": "ASESMEN KEAGAMAAN — P15 — Hujan Rahmat Allah dan Pelangi Ayat Allah"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "week_num": 16,
+          "label": "ASESMEN KEAGAMAAN — P16 — Bulan Hilal Ramadhan dan Bintang Kisah Ibrahim"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 17,
+          "label": "ASESMEN KEAGAMAAN — P17 — Angin Tentara Allah Kisah Nabi Sulaiman"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "week_num": 18,
+          "label": "ASESMEN KEAGAMAAN — P18 — Bumi Khalifah Cinta Lingkungan dan Tata Surya"
+        }
+      ],
+      "07-ASESMEN-KHAS-RA": [
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P1_Mengenal-Diri-Cinta-Allah-Rasul_KPM_Alia_Grafika.docx",
+          "week_num": 1,
+          "label": "ASESMEN KHAS RA — P1 — Mengenal Diri Cinta Allah Rasul"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P2_Ruang-Alat-RA-Cinta-Ilmu_KPM_Alia_Grafika.docx",
+          "week_num": 2,
+          "label": "ASESMEN KHAS RA — P2 — Ruang Alat RA Cinta Ilmu"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P3_Teman-Bunda-Guru-Cinta-Ortu-Guru_KPM_Alia_Grafika.docx",
+          "week_num": 3,
+          "label": "ASESMEN KHAS RA — P3 — Teman Bunda Guru Cinta Ortu Guru"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P4_Aku-Cinta-Tanah-Airku-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 4,
+          "label": "ASESMEN KHAS RA — P4 — Aku Cinta Tanah Airku Hubbul Wathan"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P5_Bendera-Merah-Putih-Hubbul-Wathan_KPM_Alia_Grafika.docx",
+          "week_num": 5,
+          "label": "ASESMEN KHAS RA — P5 — Bendera Merah Putih Hubbul Wathan"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P6_Lambang-Garuda-Pancasila-Tauhid_KPM_Alia_Grafika.docx",
+          "week_num": 6,
+          "label": "ASESMEN KHAS RA — P6 — Lambang Garuda Pancasila Tauhid"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P7_Pahlawan-Muslim-Indonesia_KPM_Alia_Grafika.docx",
+          "week_num": 7,
+          "label": "ASESMEN KHAS RA — P7 — Pahlawan Muslim Indonesia"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P8_Busana-Muslimah-Nusantara_KPM_Alia_Grafika.docx",
+          "week_num": 8,
+          "label": "ASESMEN KHAS RA — P8 — Busana Muslimah Nusantara"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P9_Lagu-Kebangsaan-Yaa-Lal-Wathan-dan-Shalawat_KPM_Alia_Grafika.docx",
+          "week_num": 9,
+          "label": "ASESMEN KHAS RA — P9 — Lagu Kebangsaan Yaa Lal Wathan dan Shalawat"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P10_Ruang-Rumah-dan-Keluarga-Muslim_KPM_Alia_Grafika.docx",
+          "week_num": 10,
+          "label": "ASESMEN KHAS RA — P10 — Ruang Rumah dan Keluarga Muslim"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P11_Alat-Rumah-Tangga-dan-Alat-Ibadah_KPM_Alia_Grafika.docx",
+          "week_num": 11,
+          "label": "ASESMEN KHAS RA — P11 — Alat Rumah Tangga dan Alat Ibadah"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P12_Halaman-dan-Kebun-Cinta-Lingkungan_KPM_Alia_Grafika.docx",
+          "week_num": 12,
+          "label": "ASESMEN KHAS RA — P12 — Halaman dan Kebun Cinta Lingkungan"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P13_Tetangga-dan-Lingkungan-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 13,
+          "label": "ASESMEN KHAS RA — P13 — Tetangga dan Lingkungan Cinta Sesama"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P14_Matahari-Cinta-Allah-Syukur-Ciptaan_KPM_Alia_Grafika.docx",
+          "week_num": 14,
+          "label": "ASESMEN KHAS RA — P14 — Matahari Cinta Allah Syukur Ciptaan"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P15_Hujan-Rahmat-Allah-dan-Pelangi-Ayat-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 15,
+          "label": "ASESMEN KHAS RA — P15 — Hujan Rahmat Allah dan Pelangi Ayat Allah"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P16_Bulan-Hilal-Ramadhan-dan-Bintang-Kisah-Ibrahim_KPM_Alia_Grafika.docx",
+          "week_num": 16,
+          "label": "ASESMEN KHAS RA — P16 — Bulan Hilal Ramadhan dan Bintang Kisah Ibrahim"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P17_Angin-Tentara-Allah-Kisah-Nabi-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 17,
+          "label": "ASESMEN KHAS RA — P17 — Angin Tentara Allah Kisah Nabi Sulaiman"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P18_Bumi-Khalifah-Cinta-Lingkungan-dan-Tata-Surya_KPM_Alia_Grafika.docx",
+          "week_num": 18,
+          "label": "ASESMEN KHAS RA — P18 — Bumi Khalifah Cinta Lingkungan dan Tata Surya"
+        }
+      ],
+      "08-REKAP-SUMATIF": [
+        {
+          "template_file": "REKAP_SUMATIF_CEKLIS_RA-CAHAYA-CINTA_KB-2-3_Periode-1_Jul-Sep_P1-P9_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/08-REKAP-SUMATIF/REKAP_SUMATIF_CEKLIS_RA-CAHAYA-CINTA_KB-2-3_Periode-1_Jul-Sep_P1-P9_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "REKAP — SUMATIF — CEKLIS — Periode 1 — Jul Sep — P1 P9"
+        },
+        {
+          "template_file": "REKAP_SUMATIF_CEKLIS_RA-CAHAYA-CINTA_KB-2-3_Periode-2_Sep-Nov_P10-P18_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/08-REKAP-SUMATIF/REKAP_SUMATIF_CEKLIS_RA-CAHAYA-CINTA_KB-2-3_Periode-2_Sep-Nov_P10-P18_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "REKAP — SUMATIF — CEKLIS — Periode 2 — Sep Nov — P10 P18"
+        }
+      ],
+      "09-KOKURIKULER": [
+        {
+          "template_file": "KOKURIKULER_RA_1_Kolaboratif_KB_Lingkunganku-Bersih-Imanku-Kuat_RA_Cahaya_Cinta.docx",
+          "rel_path": "sem1/09-KOKURIKULER/KOKURIKULER_RA_1_Kolaboratif_KB_Lingkunganku-Bersih-Imanku-Kuat_RA_Cahaya_Cinta.docx",
+          "week_num": null,
+          "label": "KOKURIKULER — RA — 1 — Kolaboratif — KB — Lingkunganku Bersih Imanku Kuat"
+        },
+        {
+          "template_file": "KOKURIKULER_RA_2_7KAIH_KB_Kebiasaan-Hebatku_RA_Cahaya_Cinta.docx",
+          "rel_path": "sem1/09-KOKURIKULER/KOKURIKULER_RA_2_7KAIH_KB_Kebiasaan-Hebatku_RA_Cahaya_Cinta.docx",
+          "week_num": null,
+          "label": "KOKURIKULER — RA — 2 — 7KAIH — KB — Kebiasaan Hebatku"
+        },
+        {
+          "template_file": "KOKURIKULER_RA_3_CaraLainnya_KB_Cinta-Budaya-Takalar_RA_Cahaya_Cinta.docx",
+          "rel_path": "sem1/09-KOKURIKULER/KOKURIKULER_RA_3_CaraLainnya_KB_Cinta-Budaya-Takalar_RA_Cahaya_Cinta.docx",
+          "week_num": null,
+          "label": "KOKURIKULER — RA — 3 — CaraLainnya — KB — Cinta Budaya Takalar"
+        },
+        {
+          "template_file": "KOKURIKULER_RA_4_Kolaboratif-Sem2_KB_Air-Sahabatku_RA_Cahaya_Cinta.docx",
+          "rel_path": "sem1/09-KOKURIKULER/KOKURIKULER_RA_4_Kolaboratif-Sem2_KB_Air-Sahabatku_RA_Cahaya_Cinta.docx",
+          "week_num": null,
+          "label": "KOKURIKULER — RA — 4 — Kolaboratif Sem2 — KB — Air Sahabatku"
+        }
+      ],
+      "10-DAFTAR-HADIR": [
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_07-Juli-2026_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_07-Juli-2026_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 07 Juli 2026"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_08-Agustus-2026_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_08-Agustus-2026_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 08 Agustus 2026"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_09-September-2026_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_09-September-2026_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 09 September 2026"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_10-Oktober-2026_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_10-Oktober-2026_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 10 Oktober 2026"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_11-November-2026_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_11-November-2026_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 11 November 2026"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_12-Desember-2026_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_12-Desember-2026_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 12 Desember 2026"
+        }
+      ],
+      "11-JURNAL-GURU": [
+        {
+          "template_file": "JURNAL-GURU_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/11-JURNAL-GURU/JURNAL-GURU_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "JURNAL GURU — SEMESTER 1"
+        }
+      ],
+      "12-BUKU-PENGHUBUNG": [
+        {
+          "template_file": "BUKU-PENGHUBUNG-7KAIH_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/12-BUKU-PENGHUBUNG/BUKU-PENGHUBUNG-7KAIH_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "BUKU PENGHUBUNG 7KAIH — SEMESTER 1"
+        }
+      ],
+      "13-JADWAL-HARIAN": [
+        {
+          "template_file": "JADWAL-HARIAN_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/13-JADWAL-HARIAN/JADWAL-HARIAN_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "JADWAL HARIAN — SEMESTER 1"
+        }
+      ],
+      "14-JADWAL-MINGGUAN": [
+        {
+          "template_file": "JADWAL-MINGGUAN_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/14-JADWAL-MINGGUAN/JADWAL-MINGGUAN_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-1_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "JADWAL MINGGUAN — SEMESTER 1"
+        }
+      ],
+      "15-PROGRAM-TAHUNAN": [
+        {
+          "template_file": "PROGRAM-KEGIATAN-TAHUNAN_RA-CAHAYA-CINTA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem1/15-PROGRAM-TAHUNAN/PROGRAM-KEGIATAN-TAHUNAN_RA-CAHAYA-CINTA_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "PROGRAM KEGIATAN TAHUNAN"
+        }
+      ]
+    },
+    "2": {
+      "01-PROTA": [
+        {
+          "template_file": "PROTA_RA-CAHAYA-CINTA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/01-PROTA/PROTA_RA-CAHAYA-CINTA_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "PROTA"
+        }
+      ],
+      "02-PROSEM": [
+        {
+          "template_file": "PROSEM_RA-CAHAYA-CINTA_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/02-PROSEM/PROSEM_RA-CAHAYA-CINTA_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "PROSEM — SEMESTER 2"
+        }
+      ],
+      "03-RPM": [
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 19,
+          "label": "RPM — P19 — Mengenal Bencana sebagai Ujian Allah"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "week_num": 20,
+          "label": "RPM — P20 — Tas Siaga Cinta Ilmu dan Tawakal"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "week_num": 21,
+          "label": "RPM — P21 — Tanda Bahaya dan Doa Keselamatan"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 22,
+          "label": "RPM — P22 — Evakuasi dan Taawun Cinta Sesama"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "week_num": 23,
+          "label": "RPM — P23 — Marhaban ya Ramadhan"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "week_num": 24,
+          "label": "RPM — P24 — Puasa Sahur Sunnah dan Berbuka Kurma"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "week_num": 25,
+          "label": "RPM — P25 — Tarawih Tadarus dan Zakat Fitrah"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "week_num": 26,
+          "label": "RPM — P26 — Pohon Ciptaan Allah dan Amal Jariyah"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "week_num": 27,
+          "label": "RPM — P27 — Sayur Buah Qurani dan Bunga Cinta Rezeki Berkah"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "week_num": 28,
+          "label": "RPM — P28 — Hewan Peliharaan dan Hewan Qurban Idul Adha"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "week_num": 29,
+          "label": "RPM — P29 — Hewan dalam Al Quran dan Hewan Dilindungi"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 30,
+          "label": "RPM — P30 — Serangga Lebah QS an Nahl Semut Kisah Sulaiman"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "week_num": 31,
+          "label": "RPM — P31 — Profesi di Sekitarku"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "week_num": 32,
+          "label": "RPM — P32 — Profesi Masa Kini Islami"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "week_num": 33,
+          "label": "RPM — P33 — Teknologi Komunikasi Islami Aplikasi RA"
+        },
+        {
+          "template_file": "RPM_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/03-RPM/RPM_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 34,
+          "label": "RPM — P34 — Transportasi Masa Kini Kisah Nabi Nuh Sulaiman"
+        }
+      ],
+      "04-RPPH": [
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 19,
+          "label": "RPPH HARIAN — P19 — Mengenal Bencana sebagai Ujian Allah"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "week_num": 20,
+          "label": "RPPH HARIAN — P20 — Tas Siaga Cinta Ilmu dan Tawakal"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "week_num": 21,
+          "label": "RPPH HARIAN — P21 — Tanda Bahaya dan Doa Keselamatan"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 22,
+          "label": "RPPH HARIAN — P22 — Evakuasi dan Taawun Cinta Sesama"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "week_num": 23,
+          "label": "RPPH HARIAN — P23 — Marhaban ya Ramadhan"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "week_num": 24,
+          "label": "RPPH HARIAN — P24 — Puasa Sahur Sunnah dan Berbuka Kurma"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "week_num": 25,
+          "label": "RPPH HARIAN — P25 — Tarawih Tadarus dan Zakat Fitrah"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "week_num": 26,
+          "label": "RPPH HARIAN — P26 — Pohon Ciptaan Allah dan Amal Jariyah"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "week_num": 27,
+          "label": "RPPH HARIAN — P27 — Sayur Buah Qurani dan Bunga Cinta Rezeki Berkah"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "week_num": 28,
+          "label": "RPPH HARIAN — P28 — Hewan Peliharaan dan Hewan Qurban Idul Adha"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "week_num": 29,
+          "label": "RPPH HARIAN — P29 — Hewan dalam Al Quran dan Hewan Dilindungi"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 30,
+          "label": "RPPH HARIAN — P30 — Serangga Lebah QS an Nahl Semut Kisah Sulaiman"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "week_num": 31,
+          "label": "RPPH HARIAN — P31 — Profesi di Sekitarku"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "week_num": 32,
+          "label": "RPPH HARIAN — P32 — Profesi Masa Kini Islami"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "week_num": 33,
+          "label": "RPPH HARIAN — P33 — Teknologi Komunikasi Islami Aplikasi RA"
+        },
+        {
+          "template_file": "RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/04-RPPH/RPPH-HARIAN_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 34,
+          "label": "RPPH HARIAN — P34 — Transportasi Masa Kini Kisah Nabi Nuh Sulaiman"
+        }
+      ],
+      "05-ASESMEN-FORMATIF": [
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 19,
+          "label": "ASESMEN FORMATIF — P19 — Mengenal Bencana sebagai Ujian Allah"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "week_num": 20,
+          "label": "ASESMEN FORMATIF — P20 — Tas Siaga Cinta Ilmu dan Tawakal"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "week_num": 21,
+          "label": "ASESMEN FORMATIF — P21 — Tanda Bahaya dan Doa Keselamatan"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 22,
+          "label": "ASESMEN FORMATIF — P22 — Evakuasi dan Taawun Cinta Sesama"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "week_num": 23,
+          "label": "ASESMEN FORMATIF — P23 — Marhaban ya Ramadhan"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "week_num": 24,
+          "label": "ASESMEN FORMATIF — P24 — Puasa Sahur Sunnah dan Berbuka Kurma"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "week_num": 25,
+          "label": "ASESMEN FORMATIF — P25 — Tarawih Tadarus dan Zakat Fitrah"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "week_num": 26,
+          "label": "ASESMEN FORMATIF — P26 — Pohon Ciptaan Allah dan Amal Jariyah"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "week_num": 27,
+          "label": "ASESMEN FORMATIF — P27 — Sayur Buah Qurani dan Bunga Cinta Rezeki Berkah"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "week_num": 28,
+          "label": "ASESMEN FORMATIF — P28 — Hewan Peliharaan dan Hewan Qurban Idul Adha"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "week_num": 29,
+          "label": "ASESMEN FORMATIF — P29 — Hewan dalam Al Quran dan Hewan Dilindungi"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 30,
+          "label": "ASESMEN FORMATIF — P30 — Serangga Lebah QS an Nahl Semut Kisah Sulaiman"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "week_num": 31,
+          "label": "ASESMEN FORMATIF — P31 — Profesi di Sekitarku"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "week_num": 32,
+          "label": "ASESMEN FORMATIF — P32 — Profesi Masa Kini Islami"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "week_num": 33,
+          "label": "ASESMEN FORMATIF — P33 — Teknologi Komunikasi Islami Aplikasi RA"
+        },
+        {
+          "template_file": "ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/05-ASESMEN-FORMATIF/ASESMEN-FORMATIF_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 34,
+          "label": "ASESMEN FORMATIF — P34 — Transportasi Masa Kini Kisah Nabi Nuh Sulaiman"
+        }
+      ],
+      "06-ASESMEN-KEAGAMAAN": [
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 19,
+          "label": "ASESMEN KEAGAMAAN — P19 — Mengenal Bencana sebagai Ujian Allah"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "week_num": 20,
+          "label": "ASESMEN KEAGAMAAN — P20 — Tas Siaga Cinta Ilmu dan Tawakal"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "week_num": 21,
+          "label": "ASESMEN KEAGAMAAN — P21 — Tanda Bahaya dan Doa Keselamatan"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 22,
+          "label": "ASESMEN KEAGAMAAN — P22 — Evakuasi dan Taawun Cinta Sesama"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "week_num": 23,
+          "label": "ASESMEN KEAGAMAAN — P23 — Marhaban ya Ramadhan"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "week_num": 24,
+          "label": "ASESMEN KEAGAMAAN — P24 — Puasa Sahur Sunnah dan Berbuka Kurma"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "week_num": 25,
+          "label": "ASESMEN KEAGAMAAN — P25 — Tarawih Tadarus dan Zakat Fitrah"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "week_num": 26,
+          "label": "ASESMEN KEAGAMAAN — P26 — Pohon Ciptaan Allah dan Amal Jariyah"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "week_num": 27,
+          "label": "ASESMEN KEAGAMAAN — P27 — Sayur Buah Qurani dan Bunga Cinta Rezeki Berkah"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "week_num": 28,
+          "label": "ASESMEN KEAGAMAAN — P28 — Hewan Peliharaan dan Hewan Qurban Idul Adha"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "week_num": 29,
+          "label": "ASESMEN KEAGAMAAN — P29 — Hewan dalam Al Quran dan Hewan Dilindungi"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 30,
+          "label": "ASESMEN KEAGAMAAN — P30 — Serangga Lebah QS an Nahl Semut Kisah Sulaiman"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "week_num": 31,
+          "label": "ASESMEN KEAGAMAAN — P31 — Profesi di Sekitarku"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "week_num": 32,
+          "label": "ASESMEN KEAGAMAAN — P32 — Profesi Masa Kini Islami"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "week_num": 33,
+          "label": "ASESMEN KEAGAMAAN — P33 — Teknologi Komunikasi Islami Aplikasi RA"
+        },
+        {
+          "template_file": "ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/06-ASESMEN-KEAGAMAAN/ASESMEN-KEAGAMAAN_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 34,
+          "label": "ASESMEN KEAGAMAAN — P34 — Transportasi Masa Kini Kisah Nabi Nuh Sulaiman"
+        }
+      ],
+      "07-ASESMEN-KHAS-RA": [
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P19_Mengenal-Bencana-sebagai-Ujian-Allah_KPM_Alia_Grafika.docx",
+          "week_num": 19,
+          "label": "ASESMEN KHAS RA — P19 — Mengenal Bencana sebagai Ujian Allah"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P20_Tas-Siaga-Cinta-Ilmu-dan-Tawakal_KPM_Alia_Grafika.docx",
+          "week_num": 20,
+          "label": "ASESMEN KHAS RA — P20 — Tas Siaga Cinta Ilmu dan Tawakal"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P21_Tanda-Bahaya-dan-Doa-Keselamatan_KPM_Alia_Grafika.docx",
+          "week_num": 21,
+          "label": "ASESMEN KHAS RA — P21 — Tanda Bahaya dan Doa Keselamatan"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P22_Evakuasi-dan-Taawun-Cinta-Sesama_KPM_Alia_Grafika.docx",
+          "week_num": 22,
+          "label": "ASESMEN KHAS RA — P22 — Evakuasi dan Taawun Cinta Sesama"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P23_Marhaban-ya-Ramadhan_KPM_Alia_Grafika.docx",
+          "week_num": 23,
+          "label": "ASESMEN KHAS RA — P23 — Marhaban ya Ramadhan"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P24_Puasa-Sahur-Sunnah-dan-Berbuka-Kurma_KPM_Alia_Grafika.docx",
+          "week_num": 24,
+          "label": "ASESMEN KHAS RA — P24 — Puasa Sahur Sunnah dan Berbuka Kurma"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P25_Tarawih-Tadarus-dan-Zakat-Fitrah_KPM_Alia_Grafika.docx",
+          "week_num": 25,
+          "label": "ASESMEN KHAS RA — P25 — Tarawih Tadarus dan Zakat Fitrah"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P26_Pohon-Ciptaan-Allah-dan-Amal-Jariyah_KPM_Alia_Grafika.docx",
+          "week_num": 26,
+          "label": "ASESMEN KHAS RA — P26 — Pohon Ciptaan Allah dan Amal Jariyah"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P27_Sayur-Buah-Qurani-dan-Bunga-Cinta-Rezeki-Berkah_KPM_Alia_Grafika.docx",
+          "week_num": 27,
+          "label": "ASESMEN KHAS RA — P27 — Sayur Buah Qurani dan Bunga Cinta Rezeki Berkah"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P28_Hewan-Peliharaan-dan-Hewan-Qurban-Idul-Adha_KPM_Alia_Grafika.docx",
+          "week_num": 28,
+          "label": "ASESMEN KHAS RA — P28 — Hewan Peliharaan dan Hewan Qurban Idul Adha"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P29_Hewan-dalam-Al-Quran-dan-Hewan-Dilindungi_KPM_Alia_Grafika.docx",
+          "week_num": 29,
+          "label": "ASESMEN KHAS RA — P29 — Hewan dalam Al Quran dan Hewan Dilindungi"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P30_Serangga-Lebah-QS-an-Nahl-Semut-Kisah-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 30,
+          "label": "ASESMEN KHAS RA — P30 — Serangga Lebah QS an Nahl Semut Kisah Sulaiman"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P31_Profesi-di-Sekitarku_KPM_Alia_Grafika.docx",
+          "week_num": 31,
+          "label": "ASESMEN KHAS RA — P31 — Profesi di Sekitarku"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P32_Profesi-Masa-Kini-Islami_KPM_Alia_Grafika.docx",
+          "week_num": 32,
+          "label": "ASESMEN KHAS RA — P32 — Profesi Masa Kini Islami"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P33_Teknologi-Komunikasi-Islami-Aplikasi-RA_KPM_Alia_Grafika.docx",
+          "week_num": 33,
+          "label": "ASESMEN KHAS RA — P33 — Teknologi Komunikasi Islami Aplikasi RA"
+        },
+        {
+          "template_file": "ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/07-ASESMEN-KHAS-RA/ASESMEN-KHAS-RA_RA-CAHAYA-CINTA_KB-2-3_P34_Transportasi-Masa-Kini-Kisah-Nabi-Nuh-Sulaiman_KPM_Alia_Grafika.docx",
+          "week_num": 34,
+          "label": "ASESMEN KHAS RA — P34 — Transportasi Masa Kini Kisah Nabi Nuh Sulaiman"
+        }
+      ],
+      "08-REKAP-SUMATIF": [
+        {
+          "template_file": "REKAP_SUMATIF_CEKLIS_RA-CAHAYA-CINTA_KB-2-3_Periode-1_Jan-Mar_P19-P26_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/08-REKAP-SUMATIF/REKAP_SUMATIF_CEKLIS_RA-CAHAYA-CINTA_KB-2-3_Periode-1_Jan-Mar_P19-P26_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "REKAP — SUMATIF — CEKLIS — Periode 1 — Jan Mar — P19 P26"
+        },
+        {
+          "template_file": "REKAP_SUMATIF_CEKLIS_RA-CAHAYA-CINTA_KB-2-3_Periode-2_Mar-Mei_P27-P34_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/08-REKAP-SUMATIF/REKAP_SUMATIF_CEKLIS_RA-CAHAYA-CINTA_KB-2-3_Periode-2_Mar-Mei_P27-P34_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "REKAP — SUMATIF — CEKLIS — Periode 2 — Mar Mei — P27 P34"
+        }
+      ],
+      "09-KOKURIKULER": [
+        {
+          "template_file": "KOKURIKULER_RA_1_Kolaboratif_KB_Lingkunganku-Bersih-Imanku-Kuat_RA_Cahaya_Cinta.docx",
+          "rel_path": "sem2/09-KOKURIKULER/KOKURIKULER_RA_1_Kolaboratif_KB_Lingkunganku-Bersih-Imanku-Kuat_RA_Cahaya_Cinta.docx",
+          "week_num": null,
+          "label": "KOKURIKULER — RA — 1 — Kolaboratif — KB — Lingkunganku Bersih Imanku Kuat"
+        },
+        {
+          "template_file": "KOKURIKULER_RA_2_7KAIH_KB_Kebiasaan-Hebatku_RA_Cahaya_Cinta.docx",
+          "rel_path": "sem2/09-KOKURIKULER/KOKURIKULER_RA_2_7KAIH_KB_Kebiasaan-Hebatku_RA_Cahaya_Cinta.docx",
+          "week_num": null,
+          "label": "KOKURIKULER — RA — 2 — 7KAIH — KB — Kebiasaan Hebatku"
+        },
+        {
+          "template_file": "KOKURIKULER_RA_3_CaraLainnya_KB_Cinta-Budaya-Takalar_RA_Cahaya_Cinta.docx",
+          "rel_path": "sem2/09-KOKURIKULER/KOKURIKULER_RA_3_CaraLainnya_KB_Cinta-Budaya-Takalar_RA_Cahaya_Cinta.docx",
+          "week_num": null,
+          "label": "KOKURIKULER — RA — 3 — CaraLainnya — KB — Cinta Budaya Takalar"
+        },
+        {
+          "template_file": "KOKURIKULER_RA_4_Kolaboratif-Sem2_KB_Air-Sahabatku_RA_Cahaya_Cinta.docx",
+          "rel_path": "sem2/09-KOKURIKULER/KOKURIKULER_RA_4_Kolaboratif-Sem2_KB_Air-Sahabatku_RA_Cahaya_Cinta.docx",
+          "week_num": null,
+          "label": "KOKURIKULER — RA — 4 — Kolaboratif Sem2 — KB — Air Sahabatku"
+        }
+      ],
+      "10-DAFTAR-HADIR": [
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_01-Januari-2027_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_01-Januari-2027_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 01 Januari 2027"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_02-Februari-2027_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_02-Februari-2027_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 02 Februari 2027"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_03-Maret-2027_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_03-Maret-2027_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 03 Maret 2027"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_04-April-2027_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_04-April-2027_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 04 April 2027"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_05-Mei-2027_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_05-Mei-2027_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 05 Mei 2027"
+        },
+        {
+          "template_file": "DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_06-Juni-2027_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/10-DAFTAR-HADIR/DAFTAR-HADIR_RA-CAHAYA-CINTA_KB-2-3_06-Juni-2027_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "DAFTAR HADIR — 06 Juni 2027"
+        }
+      ],
+      "11-JURNAL-GURU": [
+        {
+          "template_file": "JURNAL-GURU_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/11-JURNAL-GURU/JURNAL-GURU_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "JURNAL GURU — SEMESTER 2"
+        }
+      ],
+      "12-BUKU-PENGHUBUNG": [
+        {
+          "template_file": "BUKU-PENGHUBUNG-7KAIH_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/12-BUKU-PENGHUBUNG/BUKU-PENGHUBUNG-7KAIH_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "BUKU PENGHUBUNG 7KAIH — SEMESTER 2"
+        }
+      ],
+      "13-JADWAL-HARIAN": [
+        {
+          "template_file": "JADWAL-HARIAN_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/13-JADWAL-HARIAN/JADWAL-HARIAN_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "JADWAL HARIAN — SEMESTER 2"
+        }
+      ],
+      "14-JADWAL-MINGGUAN": [
+        {
+          "template_file": "JADWAL-MINGGUAN_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/14-JADWAL-MINGGUAN/JADWAL-MINGGUAN_RA-CAHAYA-CINTA_KB-2-3_SEMESTER-2_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "JADWAL MINGGUAN — SEMESTER 2"
+        }
+      ],
+      "15-PROGRAM-TAHUNAN": [
+        {
+          "template_file": "PROGRAM-KEGIATAN-TAHUNAN_RA-CAHAYA-CINTA_KPM_Alia_Grafika.docx",
+          "rel_path": "sem2/15-PROGRAM-TAHUNAN/PROGRAM-KEGIATAN-TAHUNAN_RA-CAHAYA-CINTA_KPM_Alia_Grafika.docx",
+          "week_num": null,
+          "label": "PROGRAM KEGIATAN TAHUNAN"
+        }
+      ]
+    }
+  },
+  "weeks": {
+    "1": {
+      "tema": "Aku dan RA-ku",
+      "sub_tema": "Mengenal Diri (Cinta Allah dan Rasul)",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "1 (Pekan 1) — 20 sampai 25 Juli 2026",
+      "adab_fokus": "Mensyukuri anggota tubuh sebagai ciptaan Allah dan menjaganya tetap bersih.",
+      "doa_fokus": "Doa Sebelum Belajar  ·  Doa untuk Kedua Orang Tua",
+      "hadits_fokus": "Kebersihan (kesucian) itu sebagian dari iman.",
+      "semester": 1,
+      "week_num": 1
+    },
+    "2": {
+      "tema": "Aku dan RA-ku",
+      "sub_tema": "Ruang dan Alat RA (Cinta Ilmu)",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "2 (Pekan 2) — 27 Juli sampai 1 Agustus 2026",
+      "adab_fokus": "Merapikan dan menjaga alat sekolah sebagai amanah, serta mengucap basmalah saat memulai.",
+      "doa_fokus": "Doa Sebelum Belajar  ·  Doa Masuk Masjid",
+      "hadits_fokus": "Menuntut ilmu itu wajib atas setiap muslim.",
+      "semester": 1,
+      "week_num": 2
+    },
+    "3": {
+      "tema": "Aku dan RA-ku",
+      "sub_tema": "Teman dan Bunda Guru (Cinta Orang Tua-Guru)",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "3 (Pekan 3) — 3 sampai 8 Agustus 2026",
+      "adab_fokus": "Menghormati guru, menyayangi teman, dan memberi salam ketika bertemu.",
+      "doa_fokus": "Doa Sebelum Belajar",
+      "hadits_fokus": "Senyummu di hadapan saudaramu adalah sedekah.  ·  Siapa yang tidak menyayangi, maka ia tidak akan disayangi.",
+      "semester": 1,
+      "week_num": 3
+    },
+    "4": {
+      "tema": "Indonesia Tanah Airku (Cinta Tanah Air)",
+      "sub_tema": "Aku Cinta Tanah Airku (Hubbul Wathan)",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "4 (Pekan 4) — 10 sampai 15 Agustus 2026",
+      "adab_fokus": "Mencintai tanah air sebagai bagian dari iman dan menjaga kerukunan.",
+      "doa_fokus": "Doa Sapu Jagat (Kebaikan Dunia-Akhirat)",
+      "hadits_fokus": "Seorang muslim terhadap muslim lain bagaikan bangunan yang saling menguatkan satu sama lain.",
+      "semester": 1,
+      "week_num": 4
+    },
+    "5": {
+      "tema": "Indonesia Tanah Airku (Cinta Tanah Air)",
+      "sub_tema": "Bendera Merah Putih dan Hubbul Wathan",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "5 (Pekan 5) — 17 sampai 22 Agustus 2026",
+      "adab_fokus": "Menghormati bendera dan bersyukur atas nikmat kemerdekaan.",
+      "doa_fokus": "Doa Sapu Jagat (Kebaikan Dunia-Akhirat)",
+      "hadits_fokus": "Seorang muslim terhadap muslim lain bagaikan bangunan yang saling menguatkan satu sama lain.",
+      "semester": 1,
+      "week_num": 5
+    },
+    "6": {
+      "tema": "Indonesia Tanah Airku (Cinta Tanah Air)",
+      "sub_tema": "Lambang Garuda, Pancasila, dan Tauhid",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "6 (Pekan 6) — 24 sampai 29 Agustus 2026",
+      "adab_fokus": "Meyakini ketuhanan Yang Maha Esa selaras tauhid, dan bersikap adil.",
+      "doa_fokus": "Doa Sapu Jagat (Kebaikan Dunia-Akhirat)",
+      "hadits_fokus": "Seorang muslim terhadap muslim lain bagaikan bangunan yang saling menguatkan satu sama lain.",
+      "semester": 1,
+      "week_num": 6
+    },
+    "7": {
+      "tema": "Indonesia Tanah Airku (Cinta Tanah Air)",
+      "sub_tema": "Pahlawan Muslim Indonesia",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "7 (Pekan 7) — 31 Agustus sampai 5 September 2026",
+      "adab_fokus": "Meneladani keberanian dan keikhlasan pahlawan muslim dalam berjuang.",
+      "doa_fokus": "Doa untuk Kedua Orang Tua",
+      "hadits_fokus": "Seorang muslim terhadap muslim lain bagaikan bangunan yang saling menguatkan satu sama lain.",
+      "semester": 1,
+      "week_num": 7
+    },
+    "8": {
+      "tema": "Indonesia Tanah Airku (Cinta Tanah Air)",
+      "sub_tema": "Busana Muslim/ah Nusantara",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "8 (Pekan 8) — 7 sampai 12 September 2026",
+      "adab_fokus": "Menutup aurat dengan rapi dan bersyukur atas pakaian pemberian Allah.",
+      "doa_fokus": "Doa Keluar Rumah",
+      "hadits_fokus": "Kebersihan (kesucian) itu sebagian dari iman.",
+      "semester": 1,
+      "week_num": 8
+    },
+    "9": {
+      "tema": "Indonesia Tanah Airku (Cinta Tanah Air)",
+      "sub_tema": "Lagu Kebangsaan, Yaa Lal Wathan, dan Shalawat",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "9 (Pekan 9) — 14 sampai 19 September 2026",
+      "adab_fokus": "Mencintai tanah air dan bershalawat kepada Nabi dengan penuh adab.",
+      "doa_fokus": "Doa Sapu Jagat (Kebaikan Dunia-Akhirat)",
+      "hadits_fokus": "Seorang muslim terhadap muslim lain bagaikan bangunan yang saling menguatkan satu sama lain.",
+      "semester": 1,
+      "week_num": 9
+    },
+    "10": {
+      "tema": "Rumahku Tempat Cinta Orang Tua",
+      "sub_tema": "Ruang Rumah dan Keluarga Muslim",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "10 (Pekan 10) — 21 sampai 26 September 2026",
+      "adab_fokus": "Menyayangi keluarga, berbakti kepada orang tua, dan menjaga rumah tetap bersih.",
+      "doa_fokus": "Doa untuk Kedua Orang Tua  ·  Doa Keluar Rumah",
+      "hadits_fokus": "Siapa yang tidak menyayangi, maka ia tidak akan disayangi.",
+      "semester": 1,
+      "week_num": 10
+    },
+    "11": {
+      "tema": "Rumahku Tempat Cinta Orang Tua",
+      "sub_tema": "Alat Rumah Tangga dan Alat Ibadah",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "11 (Pekan 11) — 28 September sampai 3 Oktober 2026",
+      "adab_fokus": "Menjaga dan memuliakan alat ibadah, serta menggunakan barang dengan hemat.",
+      "doa_fokus": "Doa Masuk Masjid",
+      "hadits_fokus": "Kebersihan (kesucian) itu sebagian dari iman.",
+      "semester": 1,
+      "week_num": 11
+    },
+    "12": {
+      "tema": "Rumahku Tempat Cinta Orang Tua",
+      "sub_tema": "Halaman dan Kebun (Cinta Lingkungan)",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "12 (Pekan 12) — 5 sampai 10 Oktober 2026",
+      "adab_fokus": "Menanam dan merawat tumbuhan sebagai amal jariyah dan menjaga kebersihan halaman.",
+      "doa_fokus": "Doa Sebelum Makan",
+      "hadits_fokus": "-",
+      "semester": 1,
+      "week_num": 12
+    },
+    "13": {
+      "tema": "Rumahku Tempat Cinta Orang Tua",
+      "sub_tema": "Tetangga dan Lingkungan (Cinta Sesama)",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "13 (Pekan 13) — 12 sampai 17 Oktober 2026",
+      "adab_fokus": "Memuliakan tetangga, berbagi, dan tidak mengganggu lingkungan sekitar.",
+      "doa_fokus": "-",
+      "hadits_fokus": "Barangsiapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tetangganya.  ·  Bukanlah orang beriman yang kenyang sementara tetangganya kelaparan.",
+      "semester": 1,
+      "week_num": 13
+    },
+    "14": {
+      "tema": "Cuaca dan Alam Semesta Ciptaan Allah",
+      "sub_tema": "Matahari (Cinta Allah - Syukur Ciptaan)",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "14 (Pekan 14) — 19 sampai 24 Oktober 2026",
+      "adab_fokus": "Mengenal waktu shalat lewat matahari dan menjaga shalat tepat waktu.",
+      "doa_fokus": "Doa Sebelum Belajar",
+      "hadits_fokus": "Amal yang paling dicintai Allah adalah shalat pada waktunya.",
+      "semester": 1,
+      "week_num": 14
+    },
+    "15": {
+      "tema": "Cuaca dan Alam Semesta Ciptaan Allah",
+      "sub_tema": "Hujan Rahmat Allah dan Pelangi Ayat Allah",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "15 (Pekan 15) — 26 sampai 31 Oktober 2026",
+      "adab_fokus": "Bersyukur atas hujan sebagai rahmat dan berdoa memohon kebaikan.",
+      "doa_fokus": "Doa Sapu Jagat (Kebaikan Dunia-Akhirat)",
+      "hadits_fokus": "Siapa yang tidak berterima kasih kepada manusia, ia tidak bersyukur kepada Allah.",
+      "semester": 1,
+      "week_num": 15
+    },
+    "16": {
+      "tema": "Cuaca dan Alam Semesta Ciptaan Allah",
+      "sub_tema": "Bulan, Hilal Ramadhan, dan Bintang Kisah Ibrahim",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "16 (Pekan 16) — 2 sampai 7 November 2026",
+      "adab_fokus": "Mengagumi ciptaan Allah di langit dan mengenal hilal sebagai tanda waktu.",
+      "doa_fokus": "Doa Sebelum Belajar",
+      "hadits_fokus": "-",
+      "semester": 1,
+      "week_num": 16
+    },
+    "17": {
+      "tema": "Cuaca dan Alam Semesta Ciptaan Allah",
+      "sub_tema": "Angin Tentara Allah (Kisah Nabi Sulaiman)",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "17 (Pekan 17) — 9 sampai 14 November 2026",
+      "adab_fokus": "Menyadari angin sebagai ciptaan dan tentara Allah, serta berdoa saat angin kencang.",
+      "doa_fokus": "Doa Ketika Angin Kencang",
+      "hadits_fokus": "Sekiranya kalian bertawakal kepada Allah dengan sebenar-benarnya, niscaya Dia memberi kalian rezeki.",
+      "semester": 1,
+      "week_num": 17
+    },
+    "18": {
+      "tema": "Cuaca dan Alam Semesta Ciptaan Allah",
+      "sub_tema": "Bumi (Khalifah-Cinta Lingkungan) dan Tata Surya",
+      "semester_label": "I (Satu) — Ganjil",
+      "minggu_ke": "18 (Pekan 18) — 16 sampai 21 November 2026",
+      "adab_fokus": "Mentadabburi keteraturan alam semesta sebagai tanda kebesaran Allah.",
+      "doa_fokus": "Doa Sebelum Belajar",
+      "hadits_fokus": "-",
+      "semester": 1,
+      "week_num": 18
+    },
+    "19": {
+      "tema": "Mitigasi Bencana (Cinta Sesama)",
+      "sub_tema": "Mengenal Bencana sebagai Ujian Allah",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "19 (Pekan 19) — 4 sampai 9 Januari 2027",
+      "adab_fokus": "Bersabar menghadapi ujian dan saling menolong sesama (ta'awun).",
+      "doa_fokus": "Doa Sapu Jagat (Kebaikan Dunia-Akhirat)",
+      "hadits_fokus": "Sekiranya kalian bertawakal kepada Allah dengan sebenar-benarnya, niscaya Dia memberi kalian rezeki.",
+      "semester": 2,
+      "week_num": 19
+    },
+    "20": {
+      "tema": "Mitigasi Bencana (Cinta Sesama)",
+      "sub_tema": "Tas Siaga (Cinta Ilmu + Tawakal)",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "20 (Pekan 20) — 11 sampai 16 Januari 2027",
+      "adab_fokus": "Bersiap menghadapi keadaan darurat sebagai bentuk ikhtiar dan tawakal.",
+      "doa_fokus": "Doa Keluar Rumah",
+      "hadits_fokus": "Sekiranya kalian bertawakal kepada Allah dengan sebenar-benarnya, niscaya Dia memberi kalian rezeki.",
+      "semester": 2,
+      "week_num": 20
+    },
+    "21": {
+      "tema": "Mitigasi Bencana (Cinta Sesama)",
+      "sub_tema": "Tanda Bahaya dan Doa Keselamatan",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "21 (Pekan 21) — 18 sampai 23 Januari 2027",
+      "adab_fokus": "Berdoa memohon keselamatan dan tenang saat menghadapi bahaya.",
+      "doa_fokus": "Doa Keluar Rumah  ·  Doa Sapu Jagat (Kebaikan Dunia-Akhirat)",
+      "hadits_fokus": "-",
+      "semester": 2,
+      "week_num": 21
+    },
+    "22": {
+      "tema": "Mitigasi Bencana (Cinta Sesama)",
+      "sub_tema": "Evakuasi dan Ta'awun (Cinta Sesama)",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "22 (Pekan 22) — 25 sampai 30 Januari 2027",
+      "adab_fokus": "Saling menolong (ta'awun) dan tertib saat menyelamatkan diri bersama.",
+      "doa_fokus": "-",
+      "hadits_fokus": "Seorang muslim terhadap muslim lain bagaikan bangunan yang saling menguatkan satu sama lain.  ·  Bukanlah orang beriman yang kenyang sementara tetangganya kelaparan.",
+      "semester": 2,
+      "week_num": 22
+    },
+    "23": {
+      "tema": "Ramadhanku (Cinta Allah dan Rasul)",
+      "sub_tema": "Marhaban ya Ramadhan",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "23 (Pekan 23) — 1 sampai 6 Februari 2027",
+      "adab_fokus": "Menyambut Ramadhan dengan gembira dan niat beribadah karena Allah.",
+      "doa_fokus": "Niat Puasa Ramadhan",
+      "hadits_fokus": "-",
+      "semester": 2,
+      "week_num": 23
+    },
+    "24": {
+      "tema": "Ramadhanku (Cinta Allah dan Rasul)",
+      "sub_tema": "Puasa, Sahur Sunnah, dan Berbuka Kurma",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "24 (Pekan 24) — 15 sampai 20 Februari 2027",
+      "adab_fokus": "Berpuasa, menyegerakan berbuka, dan mengakhirkan sahur sesuai sunnah.",
+      "doa_fokus": "Niat Puasa Ramadhan  ·  Doa Berbuka Puasa",
+      "hadits_fokus": "Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang terdekat denganmu.",
+      "semester": 2,
+      "week_num": 24
+    },
+    "25": {
+      "tema": "Ramadhanku (Cinta Allah dan Rasul)",
+      "sub_tema": "Tarawih, Tadarus, dan Zakat Fitrah",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "25 (Pekan 25) — 22 sampai 27 Februari 2027",
+      "adab_fokus": "Menghidupkan malam Ramadhan dengan tarawih, tadarus, dan menunaikan zakat.",
+      "doa_fokus": "Doa Masuk Masjid",
+      "hadits_fokus": "Bukanlah orang beriman yang kenyang sementara tetangganya kelaparan.",
+      "semester": 2,
+      "week_num": 25
+    },
+    "26": {
+      "tema": "Tanaman dan Hewan (Cinta Lingkungan)",
+      "sub_tema": "Pohon Ciptaan Allah dan Amal Jariyah",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "26 (Pekan 26) — 15 sampai 20 Maret 2027",
+      "adab_fokus": "Menanam pohon sebagai amal jariyah dan tidak merusak tanaman.",
+      "doa_fokus": "Doa Sebelum Makan",
+      "hadits_fokus": "-",
+      "semester": 2,
+      "week_num": 26
+    },
+    "27": {
+      "tema": "Tanaman dan Hewan (Cinta Lingkungan)",
+      "sub_tema": "Sayur, Buah Qur'ani, dan Bunga (Cinta Rezeki Berkah)",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "27 (Pekan 27) — 22 sampai 27 Maret 2027",
+      "adab_fokus": "Memilih makanan halal lagi baik (thayyib) dan bersyukur atasnya.",
+      "doa_fokus": "Doa Sebelum Makan  ·  Doa Sesudah Makan",
+      "hadits_fokus": "Sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari yang terdekat denganmu.",
+      "semester": 2,
+      "week_num": 27
+    },
+    "28": {
+      "tema": "Tanaman dan Hewan (Cinta Lingkungan)",
+      "sub_tema": "Hewan Peliharaan dan Hewan Qurban Idul Adha",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "28 (Pekan 28) — 29 Maret sampai 3 April 2027",
+      "adab_fokus": "Menyayangi dan memberi makan hewan, serta mensyukuri rezeki dari hewan ternak.",
+      "doa_fokus": "Doa Sebelum Makan",
+      "hadits_fokus": "Pada setiap makhluk bernyawa (yang kita tolong) terdapat pahala.",
+      "semester": 2,
+      "week_num": 28
+    },
+    "29": {
+      "tema": "Tanaman dan Hewan (Cinta Lingkungan)",
+      "sub_tema": "Hewan dalam Al-Qur'an dan Hewan Dilindungi",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "29 (Pekan 29) — 5 sampai 10 April 2027",
+      "adab_fokus": "Mengenal hewan yang disebut dalam Al-Qur'an dan menjaga kelestariannya.",
+      "doa_fokus": "-",
+      "hadits_fokus": "Pada setiap makhluk bernyawa (yang kita tolong) terdapat pahala.",
+      "semester": 2,
+      "week_num": 29
+    },
+    "30": {
+      "tema": "Tanaman dan Hewan (Cinta Lingkungan)",
+      "sub_tema": "Serangga (Lebah QS an-Nahl, Semut Kisah Sulaiman)",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "30 (Pekan 30) — 12 sampai 17 April 2027",
+      "adab_fokus": "Meneladani kerja sama lebah dan semut yang disebut dalam Al-Qur'an.",
+      "doa_fokus": "-",
+      "hadits_fokus": "-",
+      "semester": 2,
+      "week_num": 30
+    },
+    "31": {
+      "tema": "Profesi dan Teknologi Masa Kini (Cinta Ilmu)",
+      "sub_tema": "Profesi di Sekitarku",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "31 (Pekan 31) — 19 sampai 24 April 2027",
+      "adab_fokus": "Menghargai setiap pekerjaan halal dan bercita-cita menjadi orang bermanfaat.",
+      "doa_fokus": "Doa Sebelum Belajar",
+      "hadits_fokus": "Menuntut ilmu itu wajib atas setiap muslim.",
+      "semester": 2,
+      "week_num": 31
+    },
+    "32": {
+      "tema": "Profesi dan Teknologi Masa Kini (Cinta Ilmu)",
+      "sub_tema": "Profesi Masa Kini Islami",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "32 (Pekan 32) — 26 April sampai 1 Mei 2027",
+      "adab_fokus": "Bersungguh-sungguh menuntut ilmu untuk bekal masa depan yang bermanfaat.",
+      "doa_fokus": "Doa Sebelum Belajar",
+      "hadits_fokus": "Menuntut ilmu itu wajib atas setiap muslim.",
+      "semester": 2,
+      "week_num": 32
+    },
+    "33": {
+      "tema": "Profesi dan Teknologi Masa Kini (Cinta Ilmu)",
+      "sub_tema": "Teknologi Komunikasi Islami (Aplikasi RA)",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "33 (Pekan 33) — 3 sampai 8 Mei 2027",
+      "adab_fokus": "Menggunakan teknologi untuk kebaikan dan menjaga lisan serta adab berkomunikasi.",
+      "doa_fokus": "Doa Sebelum Belajar",
+      "hadits_fokus": "Senyummu di hadapan saudaramu adalah sedekah.",
+      "semester": 2,
+      "week_num": 33
+    },
+    "34": {
+      "tema": "Profesi dan Teknologi Masa Kini (Cinta Ilmu)",
+      "sub_tema": "Transportasi Masa Kini (Kisah Nabi Nuh-Sulaiman)",
+      "semester_label": "II (Dua) — Genap",
+      "minggu_ke": "34 (Pekan 34) — 10 sampai 15 Mei 2027",
+      "adab_fokus": "Berdoa saat naik kendaraan dan bersyukur atas kemudahan bepergian.",
+      "doa_fokus": "Doa Naik Kendaraan",
+      "hadits_fokus": "Siapa yang tidak berterima kasih kepada manusia, ia tidak bersyukur kepada Allah.",
+      "semester": 2,
+      "week_num": 34
+    }
+  }
+}
